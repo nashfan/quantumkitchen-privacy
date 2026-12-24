@@ -1,0 +1,41 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --plum: #24143f; --plum2: #3b2a5c; --ink: #2a1a4a; --muted: #6f6780;
+    --paper: #faf6ef; --line: #e6dfd2; --gold: #ffc93c; --mint: #4fe3c1;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    background: var(--paper); color: #1b1b1b; line-height: 1.85;
+    padding: 48px 24px; -webkit-text-size-adjust: 100%;
+  }
+  .container { max-width: 760px; margin: 0 auto; }
+  .brand {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    font-size: 12px; letter-spacing: .12em; color: var(--muted); text-transform: uppercase;
+    margin-bottom: 36px;
+  }
+  .brand b { color: var(--ink); }
+  .lang a { color: var(--plum2); text-decoration: none; border-bottom: 1px solid #cfc3b3; }
+  h1 { font-size: 32px; font-weight: 700; letter-spacing: -.01em; margin-bottom: 8px; color: var(--ink); }
+  .meta { font-size: 12px; color: #9a92a4; letter-spacing: .04em; margin-bottom: 40px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+  .highlight {
+    background: #f2ecff; border-left: 3px solid var(--plum2); padding: 15px 18px;
+    border-radius: 0 8px 8px 0; margin: 20px 0 32px; font-size: 14.5px; color: #362a4a;
+  }
+  h2 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 32px 0 8px; letter-spacing: .01em; }
+  h2:first-of-type { margin-top: 0; }
+  p { font-size: 15px; color: #3c3c3c; margin-bottom: 12px; }
+  ul { padding-left: 21px; margin-bottom: 12px; }
+  li { font-size: 15px; color: #3c3c3c; margin-bottom: 5px; }
+  a { color: var(--plum2); text-underline-offset: 3px; }
+  .divider { margin: 52px 0 44px; border: 0; border-top: 1px solid var(--line); }
+  .end { font-size: 14px; color: var(--muted); margin-top: 36px; }
+  footer { margin-top: 54px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 12px; color: #a098ac; letter-spacing: .04em; }
+  .pill { display: inline-block; background: #fff2c9; color: #5a4300; border-radius: 99px; padding: 1px 9px; font-size: 12px; font-weight: 700; vertical-align: 1px; }
+  @media (max-width: 520px) {
+    body { padding: 30px 18px; }
+    h1 { font-size: 26px; }
+    .brand { display: block; line-height: 1.9; }
+    .lang { margin-top: 6px; }
+  }
